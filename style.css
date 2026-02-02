@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+}
+body{
+    background: rgb(73, 75, 78);
+}
+ a{
+    text-decoration: none;
+    colour:rgb(212, 92, 92);
+ }   
+.navbar{
+    position:fixed;
+    left:0;
+    top:0;
+    width: 70%;
+    padding: 25px 9%;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    border: 2px solid red;
+}
+.navbar .logo{
+    font-size: 30px;
+    font-weight: 700;
+}
